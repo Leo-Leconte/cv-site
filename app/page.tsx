@@ -15,7 +15,7 @@ export default function Home() {
             <h2>À propos</h2>
             <p>
                 Passionné par le développement d&apos;applications, je vise à m&apos;améliorer et à
-                apprendre de nouvelles techniques. Stage de 12 à 14 semaines à partir du 15 mars 2027.
+                apprendre de nouvelles techniques. Je recherche un stage de 12 à 14 semaines à partir du 15 mars 2027.
             </p>
 
             <h2>Formation</h2>
