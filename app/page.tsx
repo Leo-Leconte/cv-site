@@ -1,69 +1,55 @@
 import Image from "next/image";
 
 export default function Home() {
-  return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
-  );
+    return (
+        <main>
+            <header className="entete">
+                <Image src="/cv-site/photo.webp" alt="Photo de Léo Leconte" width={100} height={100} />
+                <div>
+                    <h1>Léo Leconte</h1>
+                    <p>Étudiant en BUT informatique, à la recherche d&apos;un stage en développement informatique</p>
+                    <p>Lens / Hesdin - leo.leconte.pro@gmail.com - Permis B</p>
+                </div>
+            </header>
+
+            <h2>À propos</h2>
+            <p>
+                Passionné par le développement d&apos;applications, je vise à m&apos;améliorer et à
+                apprendre de nouvelles techniques. Stage de 8 à 10 semaines à partir du 13 avril 2026.
+            </p>
+
+            <h2>Formation</h2>
+            <ul>
+                <li>BUT informatique à Lens</li>
+                <li>Baccalauréat général mention assez bien (spécialités mathématiques et informatique)</li>
+            </ul>
+
+            <h2>Compétences</h2>
+            <ul>
+                <li>Programmation : Java, Python, PHP, HTML, CSS</li>
+                <li>Bases de données : SQL, PL/SQL, PostgreSQL</li>
+                <li>IDE : IntelliJ IDEA, Eclipse, PyCharm, VS Code, PhpStorm</li>
+                <li>Gestion de version : Git, GitLab</li>
+                <li>Langues : français (natif), anglais (B2), espagnol (A2)</li>
+            </ul>
+
+            <h2>Expériences</h2>
+            <ul>
+                <li>Chargé de clientèle à La Poste : accueil, conseils, aide pour les opérations postales</li>
+                <li>Portes ouvertes : accueil des parents, présentation des projets, réponses aux questions</li>
+            </ul>
+
+            <h2>Projets personnels</h2>
+            <ul>
+                <li>Jeu Zelda en 2D avec Java</li>
+                <li>Portfolio avec Angular (en développement)</li>
+            </ul>
+
+            <h2>Points forts</h2>
+            <p>Curieux, efficace, réfléchi, rigoureux</p>
+
+            <h2>Loisirs</h2>
+            <p>Karaté (ceinture marron), échecs</p>
+        </main>
+    );
 }
