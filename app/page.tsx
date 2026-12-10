@@ -37,6 +37,7 @@ export default function Home() {
             <ul>
                 <li>Chargé de clientèle à La Poste : accueil, conseils, aide pour les opérations postales</li>
                 <li>Portes ouvertes : accueil des parents, présentation des projets, réponses aux questions</li>
+                <li>Stage en développement informatique : stage de 10 semaines en tant que développeur fullstack chez Grow Your Business</li>
             </ul>
 
             <h2>Projets personnels</h2>
